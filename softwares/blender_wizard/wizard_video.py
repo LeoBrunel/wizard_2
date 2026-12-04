@@ -65,6 +65,7 @@ def playblast(directory, frange):
 
     bpy.context.scene.display.shading.use_dof = True
 
+    bpy.context.scene.render.image_settings.media_type = 'IMAGE'
     bpy.context.scene.render.image_settings.file_format = 'PNG'
     bpy.context.scene.render.image_settings.color_mode = 'RGB'
     temp_dir = os.path.join(directory, 'tmp_playblast').replace('\\', '/')
